@@ -418,13 +418,21 @@ namespace XRL.World.Parts
 					{
 						if (iTimer > 0)
 						{
+#if BUILD_2_0_211
 							E.GetParameter<StringBuilder>("Postfix").Append(" &y[&R").Append(iTimer)
+#else
+							E.GetParameter<XRL.World.Text.TextBuilder>("Postfix").Append(" &y[&R").Append(iTimer)
+#endif
 								.Append(" sec&y]");
 						}
 					}
 					else
 					{
+#if BUILD_2_0_211
 						E.GetParameter<StringBuilder>("Prefix").Append("&ydisarmed ");
+#else
+						E.GetParameter<XRL.World.Text.TextBuilder>("Prefix").Append("&ydisarmed ");
+#endif
 					}
 				}
 			}
