@@ -62,7 +62,7 @@
         <object Chance="100" Number="1" Blueprint="Slither"></object>
         <object Chance="100" Number="1" Blueprint="Hurwobble"></object>
         <object Chance="100" Number="1" Blueprint="Tinker Crab"></object>
-        <object Chance="100" Number="1" Blueprint="Fat Sack"></object>
+        <object Chance="100" Number="1" Blueprint="FatSack"></object>
     
   </population>
 

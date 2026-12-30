@@ -51,7 +51,7 @@
     <tag Name="SimpleConversation" Value="&amp;w*stares at you unblinking*&amp;y" />
     <tag Name="PetResponse" Value="gurgles" />
     <part Name="ConversationScript" ConversationID="Fish" />
-    <part Name="Corpse" CorpseChance="40" CorpseBlueprint="Raw Fish Meat" BodyDrop="false"></part> -->
+    <part Name="Corpse" CorpseChance="40" CorpseBlueprint="Raw Fish Meat"></part> -->
     <part Name="Commerce" Value="10"></part>
 
   </object>
@@ -227,7 +227,7 @@
     <tag Name="EpicFish" />
     <tag Name="ExcludeFromDynamicEncounters" Value="*noinherit"></tag>
     <part Name="Render" DisplayName="madpole" Tile="Creatures/sw_madpole.bmp"  RenderString="224" ColorString="&amp;W" />
-    <part Name="Corpse" CorpseChance="100" CorpseBlueprint="Raw Fish Meat" BodyDrop="false" />
+    <part Name="Corpse" CorpseChance="100" CorpseBlueprint="Raw Fish Meat" />
     <stat Name="Hitpoints" Value="55" />
     <stat Name="Strength" sValue="38" />
     <stat Name="Agility" sValue="27" />
@@ -260,7 +260,7 @@
     <stat Name="Level" Value="8"></stat>
     <stat Name="AV" Value="6"></stat>
     <stat Name="Hitpoints" Value="45"></stat>
-    <part Name="Corpse" CorpseChance="40" CorpseBlueprint="Hurwobble_Corpse" BodyDrop="false"></part>
+    <part Name="Corpse" CorpseChance="40" CorpseBlueprint="Hurwobble_Corpse"></part>
     <inventoryobject Blueprint="Hurwobble_Tentacles" Number="2d4"></inventoryobject>
     <tag Name="LegendaryReel" Value="10"/>
     <tag Name="EpicFish" />
@@ -299,8 +299,6 @@
     <stat Name="AV" Value="1"></stat>
     <stat Name="Level" Value="7"></stat>
     <stat Name="Hitpoints" Value="8"></stat>
-    <mutation Name="EnhancedSkeleton" Score="12"></mutation>
-    <mutation Name="KineticDampening" Score="12"></mutation>
     <part Name="Brain" Hostile="False" Factions="Crabs-100"></part>
     <inventoryobject Blueprint="Chute Crab Claw" Number="2"></inventoryobject>
     <inventoryobject Blueprint="*TinkerShells" BoostModChance="true" Number="1"/>
@@ -309,7 +307,7 @@
     <inventoryobject Blueprint="*Junk 1" Number="1d3-1" />
     <part Name="Description" Short="A small nomadic crab building its home as it travels."></part>
     <skill Name="Cudgel"></skill>
-    <skill Name="Dual_Wield"></skill>
+    <skill Name="Multiweapon_Fighting"></skill>
     <property Name="Role" Value="Minion"></property>
     <stat Name="Speed" Value="150"></stat>
     <skill Name="Tinkering_GadgetInspector" />
@@ -327,7 +325,7 @@
       <part Name="Description" Short="A gift left by a tinker crab in death." />
       <stat Name="AV" Value="1" />
       <stat Name="Hitpoints" Value="5" />
-      <part Name="TinkerItem" Bits="0" CanDisassemble="false" CanBuild="false" CanRepair="false" />
+      <part Name="TinkerItem" Bits="0" CanDisassemble="false" CanBuild="false" />
       <part Name="Examiner" Complexity="0" />
       <part Name="Metal" />
       <tag Name="AutowalkAvoidRadius" Value="1" />
@@ -341,7 +339,7 @@
     <stat Name="Level" Value="8"></stat>
     <stat Name="AV" Value="6"></stat>
     <stat Name="Hitpoints" Value="45"></stat>
-    <part Name="Corpse" CorpseChance="40" CorpseBlueprint="Sparksack Corpse" BodyDrop="false"></part>
+    <part Name="Corpse" CorpseChance="40" CorpseBlueprint="Sparksack Corpse"></part>
     <inventoryobject Blueprint="GiantAmoeba_Pseudopod" Number="4" />
     <tag Name="LegendaryReel" Value="10"/>
     <tag Name="EpicFish" />
