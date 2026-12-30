@@ -163,13 +163,13 @@ namespace XRL.World.Parts
 
             LiquidVolume liquidVolume = ParentObject.GetPart<LiquidVolume>();
             if(liquidVolume.Volume < 1000 && !liquidVolume.ContainsSignificantLiquid("water")){
-                return false;
+                return base.FireEvent(E);
             }
 
 			if (E.ID == "CanSmartUse")
 			{
                 if(!CheckRod(E.GetGameObjectParameter("User"))){
-                    return false;
+                    return base.FireEvent(E);
                 }
 				if ((!E.GetGameObjectParameter("User").IsPlayer() || !ParentObject.IsPlayerLed()) && !liquidVolume.IsFreshWater())
 				{
@@ -179,7 +179,7 @@ namespace XRL.World.Parts
 			else if (E.ID == "CanHaveSmartUseConversation")
 			{
                 if(!CheckRod(E.GetGameObjectParameter("User"))){
-                    return false;
+                    return base.FireEvent(E);
                 }
 				if (!liquidVolume.IsFreshWater())
 				{
@@ -189,7 +189,7 @@ namespace XRL.World.Parts
 			else if (E.ID == "CommandSmartUse")
 			{
                 if(!CheckRod(E.GetGameObjectParameter("User"))){
-                    return false;
+                    return base.FireEvent(E);
                 }
 				if (!E.GetGameObjectParameter("User").IsPlayer() || !ParentObject.IsPlayerLed())
 				{
@@ -199,7 +199,7 @@ namespace XRL.World.Parts
 			else if (E.ID == "GetInventoryActions")
 			{
                 if(!CheckRod(XRLCore.Core.Game.Player.Body)){
-                    return false;
+                    return base.FireEvent(E);
                 }
 				E.GetParameter<EventParameterGetInventoryActions>("Actions").AddAction("Fish", 'f',  false, "&Wf&yish", "InvCommandFish");
 			}
